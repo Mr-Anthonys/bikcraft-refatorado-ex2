@@ -1,0 +1,204 @@
+/* Estilos padrao */
+body {
+  margin: 0px;
+  background: #f7f7f7;
+}
+
+header {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  max-height: 20px;
+  padding: 40px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.main-content {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0px;
+  background: #f7f7f7;
+
+  /* Display/Tamanho */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+p,
+h1,
+h2,
+h3 {
+  margin: 0px;
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+/* Estilos Especificos */
+
+/* Navbar - Menu */
+header .bikcraft-logo {
+  cursor: pointer;
+}
+.menu {
+  /* Display */
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+.menu a {
+  background: transparent;
+  padding: 15px 30px;
+  border-radius: 4px;
+  color: #000000;
+  text-transform: uppercase;
+
+  transition: 0.1s ease-out;
+}
+
+.menu a:hover {
+  color: #900;
+  transform: translateY(-3px);
+}
+
+/* Card com conteudo principal */
+.contentCard {
+  position: relative;
+
+  max-width: 1000px;
+  box-sizing: border-box;
+}
+
+.contentCard::before {
+  content: "";
+  position: absolute;
+  width: 40px;
+  border-bottom: 4px solid #e21;
+  border-radius: 2px;
+  z-index: 2;
+  left: 48%;
+  top: 30px;
+}
+
+/* Section Bicicletas Feitas a Mao */
+.primeiraSection {
+  width: 100%;
+  display: flex;
+}
+
+.introducao {
+  position: relative;
+
+  background: #fff;
+  text-align: right;
+  width: 50%;
+
+  /* Display */
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: center;
+  gap: 20px;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.btnVerMais {
+  background: #e21;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+.btnVerMais:hover {
+  background-color: #900;
+}
+
+.introducao-imgBike {
+  width: 50%;
+}
+.introducao-imgBike img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Segunda Section */
+.segundaSection {
+  max-width: 1000px;
+  display: flex;
+}
+
+/* Subtitulo "Vantagens Bikcraft" */
+.subtituloSection {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  background-image: url(./img/onda.svg);
+  background-repeat: repeat;
+  background-size: auto;
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.subtitulo {
+  font-size: 4rem;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.2);
+  text-align: right;
+}
+
+/* Section Vantagens */
+.vantagensCard {
+  box-sizing: border-box;
+  width: 50%;
+  padding: 30px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vantagens-item {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  transition: 0.1s ease-in-out;
+}
+.vantagens-item:nth-child(odd) {
+  background-color: #f7f7f7;
+}
+.vantagens-item:hover {
+  cursor: pointer;
+  border-left: 3px solid #900;
+  transform: translateY(-5px);
+}
+.vantagens-item span {
+  display: flex;
+  gap: 12px;
+}
+
+.vantagens-item p {
+  padding: 8px;
+}
+
+/* Rodape */
+footer {
+  background: #fff;
+  width: 100%;
+  text-align: center;
+  padding: 40px;
+  box-sizing: border-box;
+  margin-top: 60px;
+}
